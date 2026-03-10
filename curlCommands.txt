@@ -1,0 +1,23 @@
+start the api with "go run ." in a git bash
+
+To hit the GET route we can run the following in a git bash 
+"curl localhost:8080/books"
+this will return the entire list of books
+
+
+To hit the POST route we can run the following in a git bash
+curl localhost:8080/books --include --header "Content-Type: application/json" -d @body.json --request "POST"
+This command will use the existing "body.json" file to simulate adding in json data for the POST
+
+
+To hit the GET by ID route we can run the following in a git bash
+"curl localhost:8080/books/2"
+this will return the book with id 2 only
+
+To hit the PATCH route and checkout a book run the following in a git bash
+"curl localhost:8080/checkout?id=2 --request "PATCH""
+This will subtract the quantity of the book with id=2 
+
+
+To hit the PATCH route to return a book run the following in a git bash
+"curl localhost:8080/return?id=2 --request "PATCH""
